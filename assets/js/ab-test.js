@@ -12,9 +12,9 @@
 
 const AB_CONFIG = {
   experimento: 'kit_premium_pdp',
-  // Substitua pelos IDs das suas contas (Google Analytics 4 e Microsoft Clarity):
-  ga4Id: 'G-XXXXXXXXXX',
-  clarityId: 'XXXXXXXXXX',
+  // IDs das contas: Google Analytics 4 (propriedade "Kit Premium - Teste AB") e Microsoft Clarity:
+  ga4Id: 'G-2L18S1NHNW',
+  clarityId: 'zn05ev6j3v',
 };
 
 const variante = document.body.dataset.variant || 'A';
