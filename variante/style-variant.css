@@ -1,0 +1,89 @@
+/* ==========================================================
+   VERSÃO B (VARIANTE) – somente as regras novas.
+   Carregado DEPOIS de style-control.css, que continua igual.
+   ========================================================== */
+
+/* Selo de personalização acima do título */
+.badge-premium {
+    display: inline-block;
+    background-color: #e8f0fb;
+    color: #0056b3;
+    border: 1px solid #b8d0ef;
+    border-radius: 999px;
+    padding: 6px 14px;
+    font-size: 0.85em;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+/* Preço: o valor principal fica igual ao controle, só ganha parcelamento e Pix abaixo */
+.product-price .current-price {
+    margin-bottom: 6px;
+}
+
+.product-price .installments,
+.product-price .pix-price {
+    display: block;
+    font-size: 1em;
+    color: #555;
+    margin-bottom: 4px;
+}
+
+.product-price .pix-price {
+    color: #1e7e34;
+    margin-bottom: 20px;
+}
+
+/* Lista de benefícios com marcador de "check" */
+.value-list {
+    list-style: none;
+    margin: 0 0 22px;
+    padding: 16px 18px;
+    background-color: #f6faf7;
+    border: 1px solid #d4ebd9;
+    border-radius: 8px;
+}
+
+.value-list li {
+    position: relative;
+    padding-left: 30px;
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+
+.value-list li:last-child {
+    margin-bottom: 0;
+}
+
+.value-list li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: #28a745;
+    color: white;
+    font-size: 0.8em;
+    font-weight: bold;
+    line-height: 20px;
+    text-align: center;
+}
+
+/* Microtexto logo abaixo do botão (o botão do controle tem margin-bottom: 25px) */
+.add-to-cart-btn {
+    margin-bottom: 8px;
+}
+
+.cta-microcopy {
+    font-size: 0.85em;
+    color: #666;
+    margin: 0 0 25px;
+}
+
+@media (max-width: 768px) {
+    .value-list {
+        padding: 14px;
+    }
+}

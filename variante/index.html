@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OfficeSupply Online - Kit Escritório Premium (Variante)</title>
+    <!-- Mesmo CSS do controle + somente as regras novas da variante -->
+    <link rel="stylesheet" href="../controle/style-control.css">
+    <link rel="stylesheet" href="style-variant.css">
+</head>
+<!-- VERSÃO B (VARIANTE)
+     Hipótese: o Kit Premium vende pouco porque a página não mostra o valor que justifica o preço.
+     Única área alterada: o bloco entre o título e o botão (proposta de valor).
+     Layout, imagem, preço, botão, características e recomendações são iguais aos do controle. -->
+<body data-variant="B">
+    <header>
+        <div class="container">
+            <h1>OfficeSupply Online</h1>
+            <nav>
+                <ul>
+                    <li><a href="#">Início</a></li>
+                    <li><a href="#">Produtos</a></li>
+                    <li><a href="#">Promoções</a></li>
+                    <li><a href="#">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="product-detail">
+            <div class="product-image">
+                <img src="../img001.jpeg" alt="Kit Escritório Premium com acessórios azul-marinho gravados com iniciais">
+            </div>
+            <div class="product-info">
+                <!-- [B] Selo de personalização: destaca um diferencial que já aparece na foto (iniciais "MB") -->
+                <span class="badge-premium">Personalização grátis com suas iniciais</span>
+
+                <h2 class="product-title">Kit Escritório Premium Clássico</h2>
+                <p class="product-category">Categoria: Kits Essenciais</p>
+
+                <!-- [B] Preço com parcelamento e desconto no Pix: reduz a percepção de "caro" -->
+                <div class="product-price">
+                    <span class="current-price">R$ 299,90</span>
+                    <span class="installments">ou <strong>10x de R$ 29,99</strong> sem juros no cartão</span>
+                    <span class="pix-price"><strong>R$ 284,90</strong> no Pix (5% de desconto)</span>
+                </div>
+
+                <!-- [B] Benefícios logo acima do botão, no campo de visão de quem decide a compra -->
+                <ul class="value-list" aria-label="Benefícios do Kit Premium">
+                    <li><strong>Gravação das iniciais inclusa</strong>: pronto para presentear</li>
+                    <li><strong>Frete grátis</strong> para todo o Brasil</li>
+                    <li><strong>Troca grátis</strong> em até 30 dias</li>
+                    <li><strong>Garantia de 12 meses</strong> contra defeitos de fabricação</li>
+                </ul>
+
+                <!-- [B] Descrição focada no benefício (o que o cliente ganha), não só na lista de itens -->
+                <p class="product-description">
+                    Transforme sua mesa em um espaço organizado e com cara de escritório executivo. Acabamento premium e suas iniciais gravadas fazem deste kit um item que dura anos e vira presente certeiro. Inclui canetas, cadernos, post-its e organizadores.
+                </p>
+
+                <button class="add-to-cart-btn" data-track="add_to_cart">Adicionar ao Carrinho</button>
+                <!-- [B] Microtexto de segurança logo abaixo do botão -->
+                <p class="cta-microcopy">Compra segura · Envio em até 2 dias úteis</p>
+
+                <div class="product-features">
+                    <h3>Características:</h3>
+                    <ul>
+                        <li>Canetas esferográficas de ponta fina</li>
+                        <li>Caderno capa dura A5</li>
+                        <li>Bloco de notas adesivas</li>
+                        <li>Organizador de mesa compacto</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <hr>
+
+        <section class="featured-products">
+            <h2>Outros Produtos que Você Pode Gostar</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <img src="../mouse.jpg" alt="Mouse Ergonômico Bluetooth">
+                    <h3>Mouse Ergonômico Bluetooth Silence</h3>
+                    <p class="card-category">Categoria: Tecnologia Essencial</p>
+                    <p class="card-price">R$ 149,90</p>
+                    <button class="add-to-cart-btn-small" data-track="ver_detalhes" data-produto="Mouse Ergonômico Bluetooth Silence">Ver Detalhes</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 OfficeSupply Online · Projeto acadêmico de Teste A/B (Fatec Cotia – DSM)</p>
+    </footer>
+
+    <script src="../assets/js/ab-test.js"></script>
+</body>
+</html>

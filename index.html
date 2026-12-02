@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OfficeSupply Online - Kit Escritório Premium</title>
+    <script>
+        /*
+         * Divisor de tráfego do Teste A/B (implementação manual, 50/50).
+         * - Sorteia A ou B na primeira visita e guarda no navegador,
+         *   para o mesmo usuário ver sempre a mesma versão.
+         * - ?v=a ou ?v=b força uma versão (útil para conferir as duas).
+         */
+        (function () {
+            var CHAVE = 'ab_kit_premium_pdp';
+            var DESTINOS = { A: 'controle/', B: 'variante/' };
+            var DIVISAO_B = 0.5; // 50% do tráfego para a variante
+
+            var forcada = new URLSearchParams(location.search).get('v');
+            var versao = forcada ? forcada.toUpperCase() : null;
+
+            if (!DESTINOS[versao]) {
+                try { versao = localStorage.getItem(CHAVE); } catch (e) { versao = null; }
+                if (!DESTINOS[versao]) {
+                    versao = Math.random() < DIVISAO_B ? 'B' : 'A';
+                }
+            }
+            try { localStorage.setItem(CHAVE, versao); } catch (e) {}
+
+            location.replace(DESTINOS[versao]);
+        })();
+    </script>
+</head>
+<body>
+    <noscript>
+        <p>Escolha uma versão: <a href="controle/">Versão A (controle)</a> · <a href="variante/">Versão B (variante)</a></p>
+    </noscript>
+</body>
+</html>
